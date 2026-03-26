@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>外接记忆库 v1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <h1>外接记忆库 v1</h1>
+      <input id="fileInput" type="file" accept=".json,application/json" />
+      <button id="importBtn">导入 JSON</button>
+      <p id="msg"></p>
+    </section>
+
+    <section class="card">
+      <input id="q" placeholder="输入关键词搜索..." />
+      <button id="searchBtn">搜索</button>
+      <button id="resetBtn">重置</button>
+    </section>
+
+    <section class="card">
+      <h3>事件 event</h3>
+      <ul id="eventList"></ul>
+      <h3>规则 rule</h3>
+      <ul id="ruleList"></ul>
+      <h3>偏好 preference</h3>
+      <ul id="preferenceList"></ul>
+      <h3>项目 project</h3>
+      <ul id="projectList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
